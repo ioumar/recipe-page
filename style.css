@@ -1,0 +1,134 @@
+@font-face {
+  font-family: "Young Serif";
+  src: url(./assets/fonts/young-serif/YoungSerif-Regular.ttf);
+}
+
+@font-face {
+  font-family: "OutfitRegular";
+  src: url(./assets/fonts/outfit/static/Outfit-Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: "OutfitMedieum";
+  src: url(./assets/fonts/outfit/static/Outfit-Medium.ttf);
+  font-weight: 600;
+}
+@font-face {
+  font-family: "OutfitBold";
+  src: url(./assets/fonts/outfit/static/Outfit-Bold.ttf);
+  font-weight: 700;
+}
+
+body {
+  background: hsl(332, 51%, 93%);
+}
+
+ul,
+ol {
+  margin: 0;
+  padding-left: 15px;
+}
+
+li {
+  font-family: "OutfitMedieum", Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.5em;
+  color: hsl(30, 10%, 34%);
+}
+
+li::marker {
+  color: hsl(332, 51%, 32%);
+}
+
+span {
+  color: hsl(24, 5%, 18%);
+  font-weight: bold;
+}
+
+h2 {
+  font-family: "OutfitBold", Arial, Helvetica, sans-serif;
+  color: hsl(14, 45%, 36%);
+  font-size: 1.5rem;
+}
+
+p {
+  font-family: "OutfitRegular", Helvetica, sans-serif;
+  font-size: 0.95rem;
+  color: hsl(30, 10%, 34%);
+}
+
+.recipe-container,
+img {
+  border-radius: 10px;
+}
+
+.recipe-container {
+  margin: 10% auto;
+  width: 40%;
+  padding: 25px;
+  background: hsl(0, 0%, 100%);
+}
+
+.recipe-container img {
+  width: 100%;
+}
+
+.hero-container h1 {
+  font-family: "Young Serif", Helvetica, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 100;
+  letter-spacing: 1px;
+  color: hsl(24, 5%, 18%);
+}
+
+.hero-container ul {
+  padding-left: 40px;
+}
+
+.preparation-time-container {
+  padding: 15px;
+  background: hsl(330, 100%, 98%);
+}
+
+.preparation-time-container h3 {
+  font-family: "OutfitRegular", Arial, Helvetica, sans-serif;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: hsl(332, 51%, 32%);
+  margin-left: 20px;
+}
+
+.instructions-container li {
+  margin-bottom: 2%;
+  padding-left: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th,
+td {
+  width: 50%;
+  padding: 10px;
+}
+
+.table-line {
+  border-bottom: 2px solid hsla(32, 10%, 34%, 0.137);
+}
+
+th {
+  text-align: left;
+  padding-left: 30px;
+  color: hsl(30, 10%, 34%);
+  font-family: "OutfitRegular", Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+  font-weight: 100;
+}
+
+td {
+  font-family: "OutfitBold", Arial, Helvetica, sans-serif;
+  color: hsl(14, 45%, 36%);
+  font-size: 0.8rem;
+}
